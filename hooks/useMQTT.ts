@@ -61,9 +61,11 @@ export function useMQTT(thresholds: Thresholds = DEFAULT_THRESHOLDS) {
       return () => serviceRef.current?.stop();
     }
 
-    const url = process.env.NEXT_PUBLIC_MQTT_WS_URL;
+    // Fallback URL if env is not defined
+    const url = process.env.NEXT_PUBLIC_MQTT_WS_URL || "wss://broker.emqx.io:8084/mqtt";
     const topic = process.env.NEXT_PUBLIC_MQTT_TOPIC || "wheelchair/data";
     const username = process.env.NEXT_PUBLIC_MQTT_USERNAME;
+    const password = process.env.NEXT_PUBLIC_MQTT_PASSWORD;
 
     if (!url) {
       setBrokerStatus("error");
@@ -74,6 +76,7 @@ export function useMQTT(thresholds: Thresholds = DEFAULT_THRESHOLDS) {
       url,
       topic,
       username,
+      password,
       onMessage: (p) => handleMessage(p, "live"),
       onStatusChange: setBrokerStatus,
     });
