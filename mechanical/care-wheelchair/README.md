@@ -80,6 +80,6 @@ Certificates and photos: [achievements](https://www.debojitsaha.me/achievements)
 
 ## Source
 
-The dashboard code is in [`non-mechanical/care-guardian/source`](../../non-mechanical/care-guardian/source). The wheelchair firmware is not published in this repository yet.
+The dashboard code is in [`non-mechanical/care-guardian/source`](../../non-mechanical/care-guardian/source). The wheelchair firmware is not included in this repository.
 
 > This is a student research prototype, not a certified medical device.
