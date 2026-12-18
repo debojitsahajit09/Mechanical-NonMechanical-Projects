@@ -20,7 +20,7 @@ npm run dev
 ```
 
 Open http://localhost:3000. The project ships pointed at the public
-`broker.hivemq.com` test broker on the `wheelchair/data` topic so it runs
+`broker.emqx.io` test broker on the `wheelchair/data` topic so it runs
 out of the box; point it at your own broker for real use (see below).
 
 ## What's real vs. UI-only (this version)
